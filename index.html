@@ -1,24 +1,8 @@
 <!DOCTYPE html> 
 <html>
 <body>
-	<canvas onmousemove="drawRect(event)" id="window" width="1080" height="720" style="border:1px solid #000000;"></canvas>
-	<script>
-		const canvas = document.getElementById("window");
-		const ctx = canvas.getContext("2d");
-		ctx.fillStyle = "red";
-	
-	
-		function drawRect(e) {
-
-		let x = e.offsetX;
-		let y = e.offsetY;
-		
-		ctx.clearRect(0,0,1080,720);
-		ctx.fillRect(x - 25, y - 25, 50, 50);
-
-		}
-
-	</script>
+	<canvas id="window" width="1080" height="720" style="border:1px solid #000000;"></canvas>
+	<script src="main.js">	</script>
 </body>
 </html>
 
